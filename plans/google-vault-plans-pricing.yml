@@ -1,0 +1,96 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://workspace.google.com/pricing.html
+sources:
+- https://workspace.google.com/pricing.html
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: per-seat
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+  managed_tier: Plus
+published: true
+note: Google Workspace plan pricing page; Vault included in Plus/Enterprise. Promotional 50% off first
+  3 months shown; annual commitment saves 16%. Enterprise is quote-only.
+plan_count: 4
+currency: USD
+plans:
+- name: Starter
+  price_text: $7 ** / user per month
+  price: 7
+  currency: USD
+  period: month
+  unit: user
+  included_quota: 30 GB pooled storage per person; secure custom business email; Gemini AI assistant in
+    Gmail; video meetings, 100 participants
+- name: Standard
+  price_text: $14 ** / user per month
+  price: 14
+  currency: USD
+  period: month
+  unit: user
+  included_quota: 2 TB storage; Gemini in Gmail, Docs, Meet; recordings; 150 participants; eSignature
+- name: Plus
+  price_text: $22 ** / user per month
+  price: 22
+  currency: USD
+  period: month
+  unit: user
+  included_quota: 5 TB storage; eDiscovery; Vault to retain, archive, and search data; Secure LDAP; 500
+    participants
+- name: Enterprise
+  price_text: Contact sales
+  period: none
+  unit: user
+  included_quota: 5 TB or upgrade for more; S/MIME; DLP; 1000 participants; Enterprise endpoint management
+rate_limit_statements:
+- Starter, Standard, and Plus plans can be purchased for a maximum of 300 users.
+- Generate interactive Audio Overviews with two AI hosts Up to 3 per day
+- Up to 20 per day
+- Meeting length (maximum) 24 hours
+x-canonical:
+  generated: '2026-11-01'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - seat
+  units:
+  - seat
+  plans:
+  - name: Starter
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Standard
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Plus
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Enterprise
+    access: other
+    model: unstated
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - none
