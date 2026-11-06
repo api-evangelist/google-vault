@@ -77,12 +77,33 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/google-vault-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/google-vault-integration-edges.yml:
     method: searched
     evidence: declared in the artifact
+  json-ld/google-vault-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-vault-export-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-vault-hold-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-vault-matter-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-vault-query-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-vault-saved-query-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -155,6 +176,9 @@ artifacts:
   lifecycle/google-vault-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
+  llms/google-vault-llms-provenance.yml:
+    method: generated
+    evidence: 'derive-llms-provenance.py: generated'
   llms/google-vault-llms.txt:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -248,6 +272,12 @@ artifacts:
     evidence: declared in the artifact
   sla/google-vault-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  vendors/google-vault-vendors.yml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/google-vault-vocabulary.yml:
+    method: derived
     evidence: declared in the artifact
   well-known/google-vault-oauth-authorization-server.json:
     method: unknown

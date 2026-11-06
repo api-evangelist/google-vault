@@ -2,6 +2,7 @@
 generated: '2026-10-28'
 method: searched
 source: https://workspace.google.com/pricing.html
+name: Google Vault API Plans
 sources:
 - https://workspace.google.com/pricing.html
 provenance:
@@ -55,7 +56,7 @@ rate_limit_statements:
 - Up to 20 per day
 - Meeting length (maximum) 24 hours
 x-canonical:
-  generated: '2026-11-02'
+  generated: '2026-11-06'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - seat
