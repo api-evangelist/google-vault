@@ -5,33 +5,42 @@ artifacts:
   agentic-access/google-vault-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/google-vault-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/google-vault-authentication.yml:
     method: searched
     evidence: declared in the artifact
   capabilities/google-vault-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/google-vault-changelog.yml:
     method: searched
     evidence: declared in the artifact
   collections/google-vault-exports-api.opencollection.json:
-    method: derived
-    evidence: openapi/google-vault-exports-api
+    method: unknown
+    evidence: no authorship recorded
   collections/google-vault-exports-api.postman_collection.json:
-    method: derived
-    evidence: openapi/google-vault-exports-api
+    method: unknown
+    evidence: no authorship recorded
   collections/google-vault-heldaccounts-api.opencollection.json:
-    method: derived
-    evidence: openapi/google-vault-heldaccounts-api
+    method: unknown
+    evidence: no authorship recorded
   collections/google-vault-heldaccounts-api.postman_collection.json:
-    method: derived
-    evidence: openapi/google-vault-heldaccounts-api
+    method: unknown
+    evidence: no authorship recorded
   collections/google-vault-holds-api.opencollection.json:
-    method: derived
-    evidence: openapi/google-vault-holds-api
+    method: unknown
+    evidence: no authorship recorded
   collections/google-vault-holds-api.postman_collection.json:
-    method: derived
-    evidence: openapi/google-vault-holds-api
+    method: unknown
+    evidence: no authorship recorded
   collections/google-vault-matters-api.opencollection.json:
     method: derived
     evidence: openapi/google-vault-matters-api
@@ -56,6 +65,9 @@ artifacts:
   collections/google-vault.postman_collection.json:
     method: derived
     evidence: openapi/google-vault
+  compliance/google-vault-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   conformance/google-vault-conformance.yml:
     method: searched
     evidence: declared in the artifact
@@ -68,6 +80,13 @@ artifacts:
   discovery/google-vault-discovery-v1.json:
     method: unknown
     evidence: no authorship recorded
+  discovery/vault-v1.json:
+    method: harvested
+    evidence: byte-identical to https://vault.googleapis.com/$discovery/rest?version=v1 (sha256 732b7eaaab64,
+      fetched 2026-11-12T01:35:16+00:00)
+  eligibility/google-vault-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   errors/google-vault-problem-types.yml:
     method: searched
     evidence: declared in the artifact
@@ -89,13 +108,25 @@ artifacts:
   json-ld/google-vault-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-vault-cancel-operation-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-vault-empty-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-vault-export-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-vault-hold-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/google-vault-list-operations-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/google-vault-matter-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/google-vault-operation-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/google-vault-query-schema.json:
@@ -107,7 +138,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -173,6 +204,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/google-vault-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -185,28 +219,12 @@ artifacts:
   mcp/google-vault-mcp.yml:
     method: derived
     evidence: declared in the artifact
-  openapi/_original/google-vault-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
-  openapi/google-vault-exports-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/google-vault-heldaccounts-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/google-vault-holds-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/google-vault-matters-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/google-vault-operations-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/google-vault-saved-queries-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   overlays/google-vault-exports-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
@@ -237,6 +255,9 @@ artifacts:
   plans/google-vault-price-estimates.yml:
     method: unknown
     evidence: no authorship recorded
+  privacy/google-vault-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/google-vault-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -272,6 +293,9 @@ artifacts:
     evidence: declared in the artifact
   sla/google-vault-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/google-vault-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vendors/google-vault-vendors.yml:
     method: unknown
