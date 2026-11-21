@@ -56,7 +56,7 @@ rate_limit_statements:
 - Up to 20 per day
 - Meeting length (maximum) 24 hours
 x-canonical:
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - seat
